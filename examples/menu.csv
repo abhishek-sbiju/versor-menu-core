@@ -1,0 +1,8 @@
+Category,SubCategory,Name,Description,Variant,Price,DietType,Tags,Available
+Starters,,Crispy Corn,Tossed with pepper and curry leaves,,189,veg,new,TRUE
+Mains,Curries,Kadai,Onion and capsicum gravy,Paneer,179,veg,,TRUE
+Mains,Curries,Kadai,Onion and capsicum gravy,Chicken,199,non-veg,,TRUE
+Mains,Curries,Butter Masala,Slow-cooked tomato gravy,Paneer / Chicken,219,,,yes
+Mains,Rice,Ghee Rice,,,149,veg,,
+Bar,,Single Malt,30 ml,,9000 (1000ml),,,TRUE
+Desserts,,Seasonal Kulfi,"Ask your server, ""today's flavour""",,129,veg,seasonal|chef,FALSE
