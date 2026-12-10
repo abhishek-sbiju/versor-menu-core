@@ -2,7 +2,7 @@
 
 **Google Sheet → typed restaurant menu.** One parser, one transform, and a per-venue config, with no runtime dependencies.
 
-This is the shared core of [Versor](https://versor.in), the web studio I run. I build websites and QR menus for restaurants and cafés, and the owner edits the menu in a Google Sheet instead of calling me. Every client site needs the same thing: read that sheet and turn it into a menu. The full write-up is at **[versor.in/whats-this-all-about](https://versor.in/whats-this-all-about)**.
+This is the shared core of [Versor](https://versor.in), the web agency I run. I build websites and QR menus for restaurants and cafés, and the owner edits the menu in a Google Sheet instead of calling me. Every client site needs the same thing: read that sheet and turn it into a menu. The full write-up is at **[versor.in/whats-this-all-about](https://versor.in/whats-this-all-about)**.
 
 ## Why it exists
 
